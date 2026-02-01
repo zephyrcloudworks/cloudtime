@@ -1,0 +1,120 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2024-10-07 02:01:05.818931",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "overtime_rate_section",
+  "normal_day",
+  "column_break_lmtf",
+  "weekly_off",
+  "column_break_gtmn",
+  "public_holiday",
+  "cloud_time_configuration_section",
+  "weekly_off_status",
+  "section_break_tlph",
+  "overtime_component",
+  "payroll_date",
+  "column_break_nuvq",
+  "paid_leaves_components"
+ ],
+ "fields": [
+  {
+   "fieldname": "overtime_rate_section",
+   "fieldtype": "Section Break",
+   "label": "Overtime Rate"
+  },
+  {
+   "fieldname": "normal_day",
+   "fieldtype": "Float",
+   "label": "Normal day"
+  },
+  {
+   "fieldname": "column_break_lmtf",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weekly_off",
+   "fieldtype": "Float",
+   "label": "Weekly off"
+  },
+  {
+   "fieldname": "column_break_gtmn",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "public_holiday",
+   "fieldtype": "Float",
+   "label": "Public holiday"
+  },
+  {
+   "fieldname": "cloud_time_configuration_section",
+   "fieldtype": "Section Break",
+   "label": "Cloud Time Configuration"
+  },
+  {
+   "description": "Add Status Name that is configure in Cloud Time For Weekly Off\n",
+   "fieldname": "weekly_off_status",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Weekly Off Status",
+   "reqd": 1
+  },
+  {
+   "fieldname": "section_break_tlph",
+   "fieldtype": "Section Break",
+   "label": "Additional Salary"
+  },
+  {
+   "fieldname": "overtime_component",
+   "fieldtype": "Link",
+   "label": "Overtime Component",
+   "options": "Salary Component",
+   "reqd": 1
+  },
+  {
+   "description": "Here you will configure Payroll Date that will be user in Additional Salary prior to this month",
+   "fieldname": "payroll_date",
+   "fieldtype": "Date",
+   "label": "Payroll Date",
+   "options": "Salary Component",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_nuvq",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "paid_leaves_components",
+   "fieldtype": "Link",
+   "label": "Paid Leaves Components",
+   "options": "Salary Component",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2025-05-22 19:52:10.815256",
+ "modified_by": "Administrator",
+ "module": "Cloud Time",
+ "name": "Overtime Rate",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "print": 1,
+   "read": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
